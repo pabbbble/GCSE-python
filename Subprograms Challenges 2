@@ -1,0 +1,324 @@
+1.
+def timetables(num1):
+    x = 1
+    while x <= 12:
+        result = num1 * x
+        x = x + 1
+    return result
+
+def menu():
+    print("0. Exit")
+    print("1. Timetables")
+menu()
+
+choice = int(input("enter option "))
+
+if choice == 0:
+    print("bye")
+elif choice == 1:
+    num1 = int(input("enter number 1-12 "))
+    result = timetables(num1)
+    print(result)
+
+2.
+def add(num1,num2):
+    result = num1 + num2
+    return result
+
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+menu()
+
+choice = int(input("choice: "))
+
+if choice == 0:
+    print("bye")
+elif choice == 2:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = add(num1,num2)
+    print(value)
+    menu()
+
+3.
+def add(num1,num2):
+    result = num1 + num2
+    return result
+
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+menu()
+
+choice = int(input("choice: "))
+
+if choice == 0:
+    print("bye")
+elif choice == 2:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = add(num1,num2)
+    print(value)
+    menu()
+
+4. 
+
+def add(num1,num2):
+    result = num1 + num2
+    return result
+def mul(num1,num2):
+    result = num1 * num2
+    return result
+def sub(num1,num2):
+    result = num1 - num2
+    return result
+def div(num1,num2):
+    result = num1 / num2
+    return result
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+    print("3 for multiplication")
+    print("4 for subtraction")
+    print("5 for division")
+menu()
+
+choice = int(input("choice: "))
+
+if choice == 0:
+    print("bye")
+elif choice == 2:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = add(num1,num2)
+    print(value)
+    menu()
+elif choice == 3:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = mult(num1,num2)
+    print(value)
+    menu()
+elif choice == 4:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = sub(num1,num2)
+    print(value)
+    menu()
+elif choice == 5:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = div(num1,num2)
+    print(value)
+    menu()
+
+5.
+
+def add(num1,num2):
+    result = num1 + num2
+    return result
+def mul(num1,num2):
+    result = num1 * num2
+    return result
+def sub(num1,num2):
+    result = num1 - num2
+    return result
+def div(num1,num2):
+    result = num1 / num2
+    return result
+def mod(num1,num2):
+    result = num1 % num2
+    return result
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+    print("3 for multiplication")
+    print("4 for subtraction")
+    print("5 for division")
+    print("6 for MOD")
+menu()
+
+choice = int(input("choice: "))
+
+if choice == 0:
+    print("bye")
+elif choice == 2:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = add(num1,num2)
+    print(value)
+    menu()
+elif choice == 3:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = mult(num1,num2)
+    print(value)
+    menu()
+elif choice == 4:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = sub(num1,num2)
+    print(value)
+    menu()
+elif choice == 5:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = div(num1,num2)
+    print(value)
+    menu()
+elif choice == 6:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = mod(num1,num2)
+    print(value)
+    menu()
+
+6.
+
+def add(num1,num2):
+    result = num1 + num2
+    return result
+def mul(num1,num2):
+    result = num1 * num2
+    return result
+def sub(num1,num2):
+    result = num1 - num2
+    return result
+def divide(num1,num2):
+    result = num1 / num2
+    return result
+def mod(num1,num2):
+    result = num1 % num2
+    return result
+def div(num1,num2):
+    result = num1 // num2
+    return result
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+    print("3 for multiplication")
+    print("4 for subtraction")
+    print("5 for division")
+    print("6 for MOD")
+menu()
+
+choice = int(input("choice: "))
+
+if choice == 0:
+    print("bye")
+elif choice == 2:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = add(num1,num2)
+    print(value)
+    menu()
+elif choice == 3:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = mult(num1,num2)
+    print(value)
+    menu()
+elif choice == 4:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = sub(num1,num2)
+    print(value)
+    menu()
+elif choice == 5:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = divide(num1,num2)
+    print(value)
+    menu()
+elif choice == 6:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = mod(num1,num2)
+    print(value)
+    menu()
+elif choice == 7:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = div(num1,num2)
+    print(value)
+    menu()
+
+7.
+
+def add(num1,num2):
+    result = num1 + num2
+    return result
+def mul(num1,num2):
+    result = num1 * num2
+    return result
+def sub(num1,num2):
+    result = num1 - num2
+    return result
+def divide(num1,num2):
+    result = num1 / num2
+    return result
+def mod(num1,num2):
+    result = num1 % num2
+    return result
+def div(num1,num2):
+    result = num1 // num2
+    return result
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+    print("3 for multiplication")
+    print("4 for subtraction")
+    print("5 for division")
+    print("6 for MOD")
+menu()
+
+choice = int(input("choice: "))
+
+if choice == 0:
+    print("bye")
+elif choice == 2:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = add(num1,num2)
+    print(value)
+    menu()
+elif choice == 3:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = mult(num1,num2)
+    print(value)
+    menu()
+elif choice == 4:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = sub(num1,num2)
+    print(value)
+    menu()
+elif choice == 5:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = divide(num1,num2)
+    print(value)
+    menu()
+elif choice == 6:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = mod(num1,num2)
+    print(value)
+    menu()
+elif choice == 7:
+    num1 = int(input("enter first number "))
+    num2 = int(input("enter second number "))
+    value = div(num1,num2)
+    print(value)
+    menu()
+else:
+    print("incorrect choice try again")
+    menu()
